@@ -1,0 +1,5606 @@
+{
+            "id": "auth_TS02A1220241332c1P52509205",
+            "object": "authorize",
+            "customer_initiated": true,
+            "authorize_debit": false,
+            "live_mode": false,
+            "api_version": "V2",
+            "method": "GET",
+            "status": "AUTHORIZED",
+            "amount": 2032,
+            "currency": "SAR",
+            "threeDSecure": true,
+            "save_card": false,
+            "product": "GOSELL",
+            "transaction": {
+                "authorization_id": "067261",
+                "timezone": "UTC+03:00",
+                "created": "1727271132205",
+                "expiry": {
+                    "period": 30,
+                    "type": "MINUTE"
+                },
+                "asynchronous": false,
+                "amount": 2032,
+                "currency": "SAR"
+            },
+            "reference": {
+                "track": "tck_TS07A1420241332Hp9c2509001",
+                "payment": "1425241332090016224",
+                "trace_id": "123456789012345",
+                "transaction": "txn_1727260363",
+                "order": "ord_1727260363",
+                "acquirer": "426910067261",
+                "gateway": "123456789012345"
+            },
+            "response": {
+                "code": "001",
+                "message": "Authorized"
+            },
+            "security": {
+                "threeDSecure": {
+                    "id": "auth_payer_AS7r47241032XKWM25xu8t455",
+                    "status": "Y"
+                }
+            },
+            "acquirer": {
+                "response": {
+                    "code": "00",
+                    "message": "Approved"
+                }
+            },
+            "gateway": {
+                "response": {
+                    "code": "0",
+                    "message": "Transaction Approved"
+                }
+            },
+            "card": {
+                "object": "card",
+                "first_six": "411111",
+                "first_eight": "41111111",
+                "scheme": "VISA",
+                "brand": "VISA",
+                "last_four": "1111"
+            },
+            "receipt": {
+                "id": "201425241332095229",
+                "email": false,
+                "sms": false
+            },
+            "customer": {
+                "id": "cus_TS05A1420241332Pw992509048",
+                "first_name": "DXB Restaurant",
+                "email": "r1@mailinator.com",
+                "phone": {
+                    "country_code": "971",
+                    "number": "987643478"
+                }
+            },
+            "source": {
+                "object": "token",
+                "type": "CARD_NOT_PRESENT",
+                "payment_type": "CREDIT",
+                "channel": "INTERNET",
+                "id": "tok_WkCu42241032UM6C25Or8C700",
+                "on_file": false,
+                "payment_method": "VISA"
+            },
+            "redirect": {
+                "status": "SUCCESS",
+                "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+            },
+            "post": {
+                "status": "PENDING",
+                "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+            },
+            "auto": {
+                "status": "SCHEDULED",
+                "type": "VOID",
+                "time": 168
+            },
+            "merchant": {
+                "country": "SA",
+                "id": "36815999"
+            },
+            "description": "Deligate service Request",
+            "metadata": {
+                "udf1": "Metadata 1"
+            },
+            "authentication": {
+                "id": "auth_payer_AS7r47241032XKWM25xu8t455"
+            }
+        } {
+  "id": "auth_TS02A3520241349r3P52509571",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 2032.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "074572",
+    "timezone": "UTC+03:00",
+    "created": "1727272175571",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 2032.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS01A3720241349Hi132509360",
+    "payment": "3725241349093604543",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727260258",
+    "order": "1851",
+    "acquirer": "426910074572",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_19rb10241050uJo025vj8C754",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "203725241349093027",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A3720241349s3MT2509391",
+    "first_name": "DXB Restaurant",
+    "email": "r1@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "987643478"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_f8o66241050abX0257z81107",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_19rb10241050uJo025vj8C754"
+  }
+} {
+  "id": "auth_TS02A3520241349r3P52509571",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 2032.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "074572",
+    "timezone": "UTC+03:00",
+    "created": "1727272175571",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 2032.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS01A3720241349Hi132509360",
+    "payment": "3725241349093604543",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727260258",
+    "order": "1851",
+    "acquirer": "426910074572",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_19rb10241050uJo025vj8C754",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "203725241349093027",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A3720241349s3MT2509391",
+    "first_name": "DXB Restaurant",
+    "email": "r1@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "987643478"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_f8o66241050abX0257z81107",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 2031.96,
+    "charge": [
+      {
+        "authorize_id": "auth_TS02A3520241349r3P52509571",
+        "id": "chg_TS05A0220241352Hw9e2509134",
+        "amount": 2031.96,
+        "created": "1727272326462",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 2031.96
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_19rb10241050uJo025vj8C754"
+  }
+} {
+  "id": "auth_TS07A1320241422Nb862509267",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 82.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "068339",
+    "timezone": "UTC+03:00",
+    "created": "1727274133267",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 82.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A1520241422Ph632509672",
+    "payment": "1525241422096726890",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727263307",
+    "order": "1852",
+    "acquirer": "426911068339",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_ts7x49241122GtXb25oL8M154",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201525241422099011",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A1520241422Lb5q2509703",
+    "first_name": "DXB Restaurant",
+    "email": "r1@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "987643478"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_ddZf43241122AUNy25X08L874",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_ts7x49241122GtXb25oL8M154"
+  }
+} {
+  "id": "auth_TS07A1320241422Nb862509267",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 82.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "068339",
+    "timezone": "UTC+03:00",
+    "created": "1727274133267",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 82.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A1520241422Ph632509672",
+    "payment": "1525241422096726890",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727263307",
+    "order": "1852",
+    "acquirer": "426911068339",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_ts7x49241122GtXb25oL8M154",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201525241422099011",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A1520241422Lb5q2509703",
+    "first_name": "DXB Restaurant",
+    "email": "r1@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "987643478"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_ddZf43241122AUNy25X08L874",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 81.96,
+    "charge": [
+      {
+        "authorize_id": "auth_TS07A1320241422Nb862509267",
+        "id": "chg_TS02A3420241423b8BR2509640",
+        "amount": 81.96,
+        "created": "1727274218190",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 81.96
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_ts7x49241122GtXb25oL8M154"
+  }
+} {
+  "id": "auth_TS03A1520241428p1RH2509108",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 82.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "073580",
+    "timezone": "UTC+03:00",
+    "created": "1727274495108",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 82.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A1720241428Fk692509199",
+    "payment": "1725241428091998399",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727263680",
+    "order": "1853",
+    "acquirer": "426911073580",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_uE1X50241128r1kR25Cm88608",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201725241428097883",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A1720241428l3T92509231",
+    "first_name": "DXB Restaurant",
+    "email": "r1@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "987643478"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_l6xK45241128WbAi25lf8J889",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_uE1X50241128r1kR25Cm88608"
+  }
+} {
+  "id": "auth_TS03A1520241428p1RH2509108",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 82.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "073580",
+    "timezone": "UTC+03:00",
+    "created": "1727274495108",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 82.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A1720241428Fk692509199",
+    "payment": "1725241428091998399",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727263680",
+    "order": "1853",
+    "acquirer": "426911073580",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_uE1X50241128r1kR25Cm88608",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201725241428097883",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A1720241428l3T92509231",
+    "first_name": "DXB Restaurant",
+    "email": "r1@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "987643478"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_l6xK45241128WbAi25lf8J889",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 81.96,
+    "charge": [
+      {
+        "authorize_id": "auth_TS03A1520241428p1RH2509108",
+        "id": "chg_TS04A4920241007e6JF2609373",
+        "amount": 81.96,
+        "created": "1727345272623",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 81.96
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_uE1X50241128r1kR25Cm88608"
+  }
+} {
+  "id": "auth_TS06A5120241136Mu130210712",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 51.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "192768",
+    "timezone": "UTC+03:00",
+    "created": "1727869011712",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 51.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A5320241136q9L90210477",
+    "payment": "5302241136104777690",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727857701",
+    "order": "1861",
+    "acquirer": "427608192768",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_44zp2824837dreS2fe9I206",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "205302241136104226",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A5320241136Mj690210524",
+    "first_name": "Flowers",
+    "email": "flowers@flowers.com",
+    "phone": {
+      "country_code": "971",
+      "number": "502693489"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_SXYE2324837N5jf2bm9q175",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_44zp2824837dreS2fe9I206"
+  }
+} {
+  "id": "auth_TS06A5120241136Mu130210712",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 51.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "192768",
+    "timezone": "UTC+03:00",
+    "created": "1727869011712",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 51.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A5320241136q9L90210477",
+    "payment": "5302241136104777690",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1727857701",
+    "order": "1861",
+    "acquirer": "427608192768",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_44zp2824837dreS2fe9I206",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "205302241136104226",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A5320241136Mj690210524",
+    "first_name": "Flowers",
+    "email": "flowers@flowers.com",
+    "phone": {
+      "country_code": "971",
+      "number": "502693489"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_SXYE2324837N5jf2bm9q175",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 51.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS06A5120241136Mu130210712",
+        "id": "chg_TS06A5620241146Oq8p0210574",
+        "amount": 51.00,
+        "created": "1727869619763",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 51.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_44zp2824837dreS2fe9I206"
+  }
+} {
+  "id": "auth_TS02A1220241332c1P52509205",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "VOID",
+  "amount": 2032.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "192781",
+    "timezone": "UTC+03:00",
+    "created": "1727271132205",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 2032.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS07A1420241332Hp9c2509001",
+    "payment": "1425241332090016224",
+    "trace_id": "123456789012345",
+    "transaction": "txn_1727260363",
+    "order": "ord_1727260363",
+    "acquirer": "426910067261",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "601",
+    "message": "Void"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_AS7r47241032XKWM25xu8t455",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201425241332095229",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A1420241332Pw992509048",
+    "first_name": "DXB Restaurant",
+    "email": "r1@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "987643478"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_WkCu42241032UM6C25Or8C700",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "VOID",
+    "type": "VOID",
+    "time": 168
+  },
+  "void": {
+    "authorize_id": "auth_TS02A1220241332c1P52509205",
+    "id": "void_TS05A1020241305Dj1l0210710",
+    "amount": 2032.00,
+    "created": "1727874311820",
+    "by": "MERCHANT",
+    "transaction_currency": "SAR",
+    "transaction_amount": 2032.00
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_AS7r47241032XKWM25xu8t455"
+  }
+} {
+  "id": "auth_TS07A2220241458l9QD0410353",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 46.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "234674",
+    "timezone": "UTC+03:00",
+    "created": "1728053902353",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 46.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS04A2420241458Hh3x0410213",
+    "payment": "2404241458102138694",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728043038",
+    "order": "1872",
+    "acquirer": "427811234674",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_9i7a59241158Y3dh4br9M315",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202404241458108222",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS04A2420241458Tu6y0410259",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "500888558"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_ygrm54241158F2JF4nT9l234",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_9i7a59241158Y3dh4br9M315"
+  }
+} {
+  "id": "auth_TS07A2220241458l9QD0410353",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 46.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "234674",
+    "timezone": "UTC+03:00",
+    "created": "1728053902353",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 46.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS04A2420241458Hh3x0410213",
+    "payment": "2404241458102138694",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728043038",
+    "order": "1872",
+    "acquirer": "427811234674",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_9i7a59241158Y3dh4br9M315",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202404241458108222",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS04A2420241458Tu6y0410259",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "500888558"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_ygrm54241158F2JF4nT9l234",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 46.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS07A2220241458l9QD0410353",
+        "id": "chg_TS02A3020241500c6ZF0410619",
+        "amount": 46.00,
+        "created": "1728054034150",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 46.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_9i7a59241158Y3dh4br9M315"
+  }
+} {
+  "id": "auth_TS02A5720241507Nt5p0410908",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 81.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "238995",
+    "timezone": "UTC+03:00",
+    "created": "1728054477908",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 81.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A0020241508Pt9c0410440",
+    "payment": "0004241508104404591",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728043659",
+    "order": "1873",
+    "acquirer": "427812238995",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_1yUY3524128Pox04Qi9U971",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "200004241508104295",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS01A0020241508o5KF0410472",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "500888558"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_Ees130241289g5x42y9K17",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_1yUY3524128Pox04Qi9U971"
+  }
+} {
+  "id": "auth_TS02A5720241507Nt5p0410908",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 81.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "238995",
+    "timezone": "UTC+03:00",
+    "created": "1728054477908",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 81.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A0020241508Pt9c0410440",
+    "payment": "0004241508104404591",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728043659",
+    "order": "1873",
+    "acquirer": "427812238995",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_1yUY3524128Pox04Qi9U971",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "200004241508104295",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS01A0020241508o5KF0410472",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "500888558"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_Ees130241289g5x42y9K17",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 81.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS02A5720241507Nt5p0410908",
+        "id": "chg_TS03A1520241509k9XP0410224",
+        "amount": 81.00,
+        "created": "1728054558616",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 81.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_1yUY3524128Pox04Qi9U971"
+  }
+} {
+  "id": "auth_TS07A0920241510Pm390410890",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 31.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "243115",
+    "timezone": "UTC+03:00",
+    "created": "1728054609890",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 31.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS04A1120241510j1RK0410660",
+    "payment": "1104241510106606190",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728043795",
+    "order": "1874",
+    "acquirer": "427812243115",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_Z5A646241210Grhl4LJ9G829",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201104241510104029",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A1120241510Rl910410692",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "500888558"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_S0c642241210Qmxa4m997193",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_Z5A646241210Grhl4LJ9G829"
+  }
+} {
+  "id": "auth_TS07A0920241510Pm390410890",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 31.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "243115",
+    "timezone": "UTC+03:00",
+    "created": "1728054609890",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 31.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS04A1120241510j1RK0410660",
+    "payment": "1104241510106606190",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728043795",
+    "order": "1874",
+    "acquirer": "427812243115",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_Z5A646241210Grhl4LJ9G829",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201104241510104029",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A1120241510Rl910410692",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "500888558"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_S0c642241210Qmxa4m997193",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 31.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS07A0920241510Pm390410890",
+        "id": "chg_TS05A1920241511Mr9j0410206",
+        "amount": 31.00,
+        "created": "1728054682534",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 31.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_Z5A646241210Grhl4LJ9G829"
+  }
+} {
+  "id": "auth_TS01A0920241308Rb861010997",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 46.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "307394",
+    "timezone": "UTC+03:00",
+    "created": "1728565689997",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 46.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS04A1120241308Nn961010809",
+    "payment": "1110241308108096585",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728548542",
+    "order": "1881",
+    "acquirer": "428410307394",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_L3F64824108qK1p10XK9c277",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201110241308104225",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS04A1120241308l9T11010872",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "55596688"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_lZf1432410808Hb10yk9v89",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_L3F64824108qK1p10XK9c277"
+  }
+} {
+  "id": "auth_TS01A0920241308Rb861010997",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 46.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "307394",
+    "timezone": "UTC+03:00",
+    "created": "1728565689997",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 46.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS04A1120241308Nn961010809",
+    "payment": "1110241308108096585",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728548542",
+    "order": "1881",
+    "acquirer": "428410307394",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_L3F64824108qK1p10XK9c277",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201110241308104225",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS04A1120241308l9T11010872",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "55596688"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_lZf1432410808Hb10yk9v89",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 46.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS01A0920241308Rb861010997",
+        "id": "chg_TS02A3320241310o9D51010066",
+        "amount": 46.00,
+        "created": "1728565836524",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 46.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_L3F64824108qK1p10XK9c277"
+  }
+} {
+  "id": "auth_TS01A2520241415Nk351010489",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 46.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "307408",
+    "timezone": "UTC+03:00",
+    "created": "1728569725489",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 46.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A2720241415g3HK1010270",
+    "payment": "2710241415102702225",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728555032",
+    "order": "1883",
+    "acquirer": "428411307408",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_lhv33241116cEj2106m9z711",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202710241415100623",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS01A2720241415Tg5j1010302",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "55596688"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_y8b858241115FdYz10rY9y836",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_lhv33241116cEj2106m9z711"
+  }
+} {
+  "id": "auth_TS01A2520241415Nk351010489",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 46.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "307408",
+    "timezone": "UTC+03:00",
+    "created": "1728569725489",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 46.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A2720241415g3HK1010270",
+    "payment": "2710241415102702225",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728555032",
+    "order": "1883",
+    "acquirer": "428411307408",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_lhv33241116cEj2106m9z711",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202710241415100623",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS01A2720241415Tg5j1010302",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "55596688"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_y8b858241115FdYz10rY9y836",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 46.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS01A2520241415Nk351010489",
+        "id": "chg_TS02A3720241430Nr891010139",
+        "amount": 46.00,
+        "created": "1728570640541",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 46.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_lhv33241116cEj2106m9z711"
+  }
+} {
+  "id": "auth_TS06A2520241704m9R31010008",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "306386",
+    "timezone": "UTC+03:00",
+    "created": "1728579865008",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS06A2620241704Fj3g1010946",
+    "payment": "2610241704109461526",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728568021",
+    "order": "1884",
+    "acquirer": "428414306386",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_NMVA324145CAz710PU9C577",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202610241704100664",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A2620241704e8P31010993",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "55596688"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_Yi4V5724144vNfg10fy9I801",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_NMVA324145CAz710PU9C577"
+  }
+} {
+  "id": "auth_TS06A2520241704m9R31010008",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "306386",
+    "timezone": "UTC+03:00",
+    "created": "1728579865008",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS06A2620241704Fj3g1010946",
+    "payment": "2610241704109461526",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728568021",
+    "order": "1884",
+    "acquirer": "428414306386",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_NMVA324145CAz710PU9C577",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202610241704100664",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A2620241704e8P31010993",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "55596688"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_Yi4V5724144vNfg10fy9I801",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS06A2520241704m9R31010008",
+        "id": "chg_TS07A0220241723Mq391010520",
+        "amount": 28.00,
+        "created": "1728580985867",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_NMVA324145CAz710PU9C577"
+  }
+} {
+  "id": "auth_TS02A1820240906Rq6m1210989",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 32.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "319839",
+    "timezone": "UTC+03:00",
+    "created": "1728723978989",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 32.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A2020240906Ns861210942",
+    "payment": "2012240906109426027",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728712591",
+    "order": "1894",
+    "acquirer": "428606319839",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_WRE3572466EKrx12hC9m903",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202112240906109428",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A2120240906l5RD1210005",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_omzu522466AaVX12kp9c537",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_WRE3572466EKrx12hC9m903"
+  }
+} {
+  "id": "auth_TS02A1820240906Rq6m1210989",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 32.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "319839",
+    "timezone": "UTC+03:00",
+    "created": "1728723978989",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 32.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A2020240906Ns861210942",
+    "payment": "2012240906109426027",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728712591",
+    "order": "1894",
+    "acquirer": "428606319839",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_WRE3572466EKrx12hC9m903",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202112240906109428",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A2120240906l5RD1210005",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_omzu522466AaVX12kp9c537",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 31.06,
+    "charge": [
+      {
+        "authorize_id": "auth_TS02A1820240906Rq6m1210989",
+        "id": "chg_TS02A0620240907c9Y81210855",
+        "amount": 31.06,
+        "created": "1728724031771",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 31.06
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_WRE3572466EKrx12hC9m903"
+  }
+} {
+  "id": "auth_TS05A1620241636Fi5p1410428",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 108.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "325515",
+    "timezone": "UTC+03:00",
+    "created": "1728923776428",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 108.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS07A1820241636n9XT1410521",
+    "payment": "1814241636105215833",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728907340",
+    "order": "1903",
+    "acquirer": "428813325515",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_j7vz562413360flp14qo9d103",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201814241636107902",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A1820241636n6K91410568",
+    "first_name": "bandanna",
+    "email": "xyz@gmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "5269359658"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_e54D50241336tSQn14aI9v62",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_j7vz562413360flp14qo9d103"
+  }
+} {
+  "id": "auth_TS05A1620241636Fi5p1410428",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 108.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "325515",
+    "timezone": "UTC+03:00",
+    "created": "1728923776428",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 108.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS07A1820241636n9XT1410521",
+    "payment": "1814241636105215833",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1728907340",
+    "order": "1903",
+    "acquirer": "428813325515",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_j7vz562413360flp14qo9d103",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201814241636107902",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A1820241636n6K91410568",
+    "first_name": "bandanna",
+    "email": "xyz@gmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "5269359658"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_e54D50241336tSQn14aI9v62",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 107.22,
+    "charge": [
+      {
+        "authorize_id": "auth_TS05A1620241636Fi5p1410428",
+        "id": "chg_TS03A5920241636x1R61410176",
+        "amount": 107.22,
+        "created": "1728923823395",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 107.22
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_j7vz562413360flp14qo9d103"
+  }
+} {
+  "id": "auth_TS05A1920241019Hy591610051",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "304523",
+    "timezone": "UTC+03:00",
+    "created": "1729073959051",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A2120241019Ym991610129",
+    "payment": "2116241019101295982",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729062576",
+    "order": "1907",
+    "acquirer": "429007304523",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_0Cg45824719cxkH166R91792",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202116241019104225",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A2120241019Fb9e1610191",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_IvxW5324719Dhzj16IL9k758",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_0Cg45824719cxkH166R91792"
+  }
+} {
+  "id": "auth_TS05A1920241019Hy591610051",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "304523",
+    "timezone": "UTC+03:00",
+    "created": "1729073959051",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A2120241019Ym991610129",
+    "payment": "2116241019101295982",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729062576",
+    "order": "1907",
+    "acquirer": "429007304523",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_0Cg45824719cxkH166R91792",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202116241019104225",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS05A2120241019Fb9e1610191",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_IvxW5324719Dhzj16IL9k758",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS05A1920241019Hy591610051",
+        "id": "chg_TS07A4820241326Bj991610157",
+        "amount": 28.00,
+        "created": "1729085212032",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_0Cg45824719cxkH166R91792"
+  }
+} {
+  "id": "auth_TS05A3020241345r9K31610581",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "302554",
+    "timezone": "UTC+03:00",
+    "created": "1729086330581",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A3220241345Rg991610756",
+    "payment": "3216241345107568291",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729075369",
+    "order": "1909",
+    "acquirer": "429010302554",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_3kZz10241046Zmqk16m69M477",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "203216241345101049",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A3220241345Hj531610865",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_8dfg4241046FJxo16Wg9h866",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_3kZz10241046Zmqk16m69M477"
+  }
+} {
+  "id": "auth_TS05A3020241345r9K31610581",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "302554",
+    "timezone": "UTC+03:00",
+    "created": "1729086330581",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A3220241345Rg991610756",
+    "payment": "3216241345107568291",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729075369",
+    "order": "1909",
+    "acquirer": "429010302554",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_3kZz10241046Zmqk16m69M477",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "203216241345101049",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A3220241345Hj531610865",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_8dfg4241046FJxo16Wg9h866",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS05A3020241345r9K31610581",
+        "id": "chg_TS07A0720241347c9MO1610469",
+        "amount": 28.00,
+        "created": "1729086431303",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_3kZz10241046Zmqk16m69M477"
+  }
+} {
+  "id": "auth_TS01A5220241610g5P91610113",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "307855",
+    "timezone": "UTC+03:00",
+    "created": "1729095052113",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS01A5420241610Jn961610306",
+    "payment": "5416241610103063126",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729075695",
+    "order": "1910",
+    "acquirer": "429013307855",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_cDcL32241311KcjM16OK9K154",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "205416241610103400",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A5420241610p9ZT1610338",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_MYNZ26241311ZIkv16hu98658",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_cDcL32241311KcjM16OK9K154"
+  }
+} {
+  "id": "auth_TS01A5220241610g5P91610113",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "307855",
+    "timezone": "UTC+03:00",
+    "created": "1729095052113",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS01A5420241610Jn961610306",
+    "payment": "5416241610103063126",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729075695",
+    "order": "1910",
+    "acquirer": "429013307855",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_cDcL32241311KcjM16OK9K154",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "205416241610103400",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A5420241610p9ZT1610338",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_MYNZ26241311ZIkv16hu98658",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS01A5220241610g5P91610113",
+        "id": "chg_TS07A3720241611o9MY1610765",
+        "amount": 28.00,
+        "created": "1729095101729",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_cDcL32241311KcjM16OK9K154"
+  }
+} {
+  "id": "auth_TS01A0120240942a3KD1710756",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "331309",
+    "timezone": "UTC+03:00",
+    "created": "1729158121756",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A0320240942y8ZQ1710870",
+    "payment": "0317240942108707994",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729147104",
+    "order": "1914",
+    "acquirer": "429106331309",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_qQ0j4124642JUVX17xe9v742",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "200317240942104547",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A0320240942Da391710901",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_Qp7F3624642sRuk17IG9l512",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_qQ0j4124642JUVX17xe9v742"
+  }
+} {
+  "id": "auth_TS01A0120240942a3KD1710756",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "331309",
+    "timezone": "UTC+03:00",
+    "created": "1729158121756",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A0320240942y8ZQ1710870",
+    "payment": "0317240942108707994",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729147104",
+    "order": "1914",
+    "acquirer": "429106331309",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_qQ0j4124642JUVX17xe9v742",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "200317240942104547",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A0320240942Da391710901",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_Qp7F3624642sRuk17IG9l512",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS01A0120240942a3KD1710756",
+        "id": "chg_TS02A5220240942Zx951710977",
+        "amount": 28.00,
+        "created": "1729158176920",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_qQ0j4124642JUVX17xe9v742"
+  }
+} {
+  "id": "auth_TS01A3720241022l3L91710921",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "001126",
+    "timezone": "UTC+03:00",
+    "created": "1729160557921",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A3920241022t9R31710983",
+    "payment": "3917241022109831316",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729149685",
+    "order": "1915",
+    "acquirer": "429107001126",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_bgRU1724723imeI17ns9I861",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "204017241022101053",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A4020241022g8TL1710046",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_ILRa1224723P4s617FG94753",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_bgRU1724723imeI17ns9I861"
+  }
+} {
+  "id": "auth_TS01A3720241022l3L91710921",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "001126",
+    "timezone": "UTC+03:00",
+    "created": "1729160557921",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS02A3920241022t9R31710983",
+    "payment": "3917241022109831316",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729149685",
+    "order": "1915",
+    "acquirer": "429107001126",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_bgRU1724723imeI17ns9I861",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "204017241022101053",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS02A4020241022g8TL1710046",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_ILRa1224723P4s617FG94753",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS01A3720241022l3L91710921",
+        "id": "chg_TS06A5020241023Qe3t1710801",
+        "amount": 28.00,
+        "created": "1729160634661",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_bgRU1724723imeI17ns9I861"
+  }
+} {
+  "id": "auth_TS07A5220241026q6Z91710203",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "004281",
+    "timezone": "UTC+03:00",
+    "created": "1729160812203",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A5420241026Og6w1710281",
+    "payment": "5417241026102811814",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729149987",
+    "order": "1916",
+    "acquirer": "429107004281",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_MHzS3124727Np4917sT9i984",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "205417241026108545",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A5420241026n9RX1710312",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_436f2724727O0Tb17Y49J218",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_MHzS3124727Np4917sT9i984"
+  }
+} {
+  "id": "auth_TS07A5220241026q6Z91710203",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "004281",
+    "timezone": "UTC+03:00",
+    "created": "1729160812203",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A5420241026Og6w1710281",
+    "payment": "5417241026102811814",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729149987",
+    "order": "1916",
+    "acquirer": "429107004281",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_MHzS3124727Np4917sT9i984",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "205417241026108545",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A5420241026n9RX1710312",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_436f2724727O0Tb17Y49J218",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS07A5220241026q6Z91710203",
+        "id": "chg_TS03A3420241027Kx3t1710343",
+        "amount": 28.00,
+        "created": "1729160858191",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_MHzS3124727Np4917sT9i984"
+  }
+} {
+  "id": "auth_TS04A4620241028g9LB1710589",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "001135",
+    "timezone": "UTC+03:00",
+    "created": "1729160926589",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS07A4820241028Ml5b1710651",
+    "payment": "4817241028106519907",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729150116",
+    "order": "1917",
+    "acquirer": "429107001135",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_bR1O2624729vShd176794507",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "204817241028103250",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A4820241028o5NO1710698",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_u9L52124729UtjI17k194591",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_bR1O2624729vShd176794507"
+  }
+} {
+  "id": "auth_TS04A4620241028g9LB1710589",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 28.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "001135",
+    "timezone": "UTC+03:00",
+    "created": "1729160926589",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 28.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS07A4820241028Ml5b1710651",
+    "payment": "4817241028106519907",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729150116",
+    "order": "1917",
+    "acquirer": "429107001135",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_bR1O2624729vShd176794507",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "204817241028103250",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A4820241028o5NO1710698",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_u9L52124729UtjI17k194591",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 28.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS04A4620241028g9LB1710589",
+        "id": "chg_TS07A3420241029l1MO1710816",
+        "amount": 28.00,
+        "created": "1729160978581",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 28.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_bR1O2624729vShd176794507"
+  }
+} {
+  "id": "auth_TS03A1820241143Ko1r1810316",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 33.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "329498",
+    "timezone": "UTC+03:00",
+    "created": "1729251798316",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 33.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A2020241143k6R91810784",
+    "payment": "2018241143107841966",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729240766",
+    "order": "1921",
+    "acquirer": "429208329498",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_ssPK58248435urI18lm9s909",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202018241143109228",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS07A2020241143j9D91810831",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_lBZN5224843G6dW18Um9C882",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_ssPK58248435urI18lm9s909"
+  }
+} {
+  "id": "auth_TS03A1820241143Ko1r1810316",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 33.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "329498",
+    "timezone": "UTC+03:00",
+    "created": "1729251798316",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 33.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS03A2020241143k6R91810784",
+    "payment": "2018241143107841966",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729240766",
+    "order": "1921",
+    "acquirer": "429208329498",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_ssPK58248435urI18lm9s909",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "202018241143109228",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS07A2020241143j9D91810831",
+    "first_name": "Sathya Grocery Store",
+    "email": "sathya112@yopmail.com",
+    "phone": {
+      "country_code": "971",
+      "number": "558855880"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_lBZN5224843G6dW18Um9C882",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 33.00,
+    "charge": [
+      {
+        "authorize_id": "auth_TS03A1820241143Ko1r1810316",
+        "id": "chg_TS01A0420241144n6N31810405",
+        "amount": 33.00,
+        "created": "1729251848315",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 33.00
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_ssPK58248435urI18lm9s909"
+  }
+} {
+  "id": "auth_TS07A1020241654l6Z92010177",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 641.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "000653",
+    "timezone": "UTC+03:00",
+    "created": "1729443250177",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 641.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS05A1220241654t6PY2010792",
+    "payment": "1220241654107926121",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729432263",
+    "order": "1942",
+    "acquirer": "429413000653",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_SMAM512413544eeY207v9Q365",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201220241654100249",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A1220241654c9P82010871",
+    "first_name": "مطاعم النخيل",
+    "email": "sonetan233@gmail.com",
+    "phone": {
+      "country_code": "966",
+      "number": "552870047"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_p8Jp45241354Vm1n20ck9V237",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_SMAM512413544eeY207v9Q365"
+  }
+} {
+  "id": "auth_TS07A1020241654l6Z92010177",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "CAPTURED",
+  "amount": 641.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "000653",
+    "timezone": "UTC+03:00",
+    "created": "1729443250177",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 641.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS05A1220241654t6PY2010792",
+    "payment": "1220241654107926121",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1729432263",
+    "order": "1942",
+    "acquirer": "429413000653",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "000",
+    "message": "Captured"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_SMAM512413544eeY207v9Q365",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201220241654100249",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS06A1220241654c9P82010871",
+    "first_name": "مطاعم النخيل",
+    "email": "sonetan233@gmail.com",
+    "phone": {
+      "country_code": "966",
+      "number": "552870047"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_p8Jp45241354Vm1n20ck9V237",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CAPTURED",
+    "type": "VOID",
+    "time": 168
+  },
+  "capture": {
+    "count": 1,
+    "amount": 640.47,
+    "charge": [
+      {
+        "authorize_id": "auth_TS07A1020241654l6Z92010177",
+        "id": "chg_TS05A5620241656g3TD2010828",
+        "amount": 640.47,
+        "created": "1729443420805",
+        "by": "MERCHANT",
+        "transaction_currency": "SAR",
+        "transaction_amount": 640.47
+      }
+    ],
+    "percentage": 0.0
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_SMAM512413544eeY207v9Q365"
+  }
+} {
+  "id": "auth_TS03A2820240953p5MK0211342",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "AUTHORIZED",
+  "amount": 4911.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "149535",
+    "timezone": "UTC+03:00",
+    "created": "1730541208342",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 4911.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS05A3020240953t9L80211717",
+    "payment": "3002240953117175698",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1730530172",
+    "order": "2019",
+    "acquirer": "430706149535",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "001",
+    "message": "Authorized"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_uNhP2924653ZTGE2f110P162",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "203002240953111280",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A3020240953Xo850211748",
+    "first_name": "Playground DXB",
+    "email": "p10@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "96332171236"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_B3jy2324653OnXz2d210E902",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "SCHEDULED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "acsEci": "05",
+    "transaction_status": "Y",
+    "id": "auth_payer_uNhP2924653ZTGE2f110P162"
+  }
+} {
+  "id": "auth_TS03A2820240953p5MK0211342",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": false,
+  "api_version": "V2",
+  "status": "VOID",
+  "amount": 4911.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "authorization_id": "191369",
+    "timezone": "UTC+03:00",
+    "created": "1730541208342",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 4911.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_TS05A3020240953t9L80211717",
+    "payment": "3002240953117175698",
+    "trace_id": "123456789012345",
+    "transaction": "LM-DS-1730530172",
+    "order": "2019",
+    "acquirer": "430706149535",
+    "gateway": "123456789012345"
+  },
+  "response": {
+    "code": "601",
+    "message": "Void"
+  },
+  "security": {
+    "threeDSecure": {
+      "id": "auth_payer_uNhP2924653ZTGE2f110P162",
+      "status": "Y"
+    }
+  },
+  "acquirer": {
+    "response": {
+      "code": "00",
+      "message": "Approved"
+    }
+  },
+  "gateway": {
+    "response": {
+      "code": "0",
+      "message": "Transaction Approved"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "203002240953111280",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "id": "cus_TS03A3020240953Xo850211748",
+    "first_name": "Playground DXB",
+    "email": "p10@mailinator.com",
+    "phone": {
+      "country_code": "971",
+      "number": "96332171236"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_B3jy2324653OnXz2d210E902",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "SUCCESS",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "VOID",
+    "type": "VOID",
+    "time": 168
+  },
+  "void": {
+    "authorize_id": "auth_TS03A2820240953p5MK0211342",
+    "id": "void_TS01A0520240949Ta990911898",
+    "amount": 4911.00,
+    "created": "1731145747461",
+    "by": "MERCHANT",
+    "transaction_currency": "SAR",
+    "transaction_amount": 4911.00
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "acsEci": "05",
+    "transaction_status": "Y",
+    "id": "auth_payer_uNhP2924653ZTGE2f110P162"
+  }
+} {
+  "id": "auth_LV04G1020241134x9FK1411654",
+  "object": "authorize",
+  "customer_initiated": true,
+  "authorize_debit": false,
+  "live_mode": true,
+  "api_version": "V2",
+  "status": "DECLINED",
+  "amount": 2578.00,
+  "currency": "SAR",
+  "threeDSecure": true,
+  "save_card": false,
+  "merchant_id": "",
+  "product": "",
+  "transaction": {
+    "timezone": "UTC+03:00",
+    "created": "1731584050654",
+    "expiry": {
+      "period": 30,
+      "type": "MINUTE"
+    },
+    "asynchronous": false,
+    "amount": 2578.00,
+    "currency": "SAR"
+  },
+  "reference": {
+    "track": "tck_LV01G1120241134Mc8g1411677",
+    "payment": "1114241134116779282",
+    "transaction": "LM-DS-1731573177",
+    "order": "2097",
+    "gateway": "00"
+  },
+  "response": {
+    "code": "504",
+    "message": "Declined, 3D Security - Card not Enrolled"
+  },
+  "gateway": {
+    "response": {
+      "code": "?"
+    }
+  },
+  "card": {
+    "object": "card",
+    "first_six": "411111",
+    "first_eight": "41111111",
+    "scheme": "VISA",
+    "brand": "VISA",
+    "last_four": "1111"
+  },
+  "receipt": {
+    "id": "201114241134111924",
+    "email": false,
+    "sms": false
+  },
+  "customer": {
+    "first_name": "ملاعب القدم",
+    "email": "mn@mn.com",
+    "phone": {
+      "country_code": "971",
+      "number": "551447985"
+    }
+  },
+  "source": {
+    "object": "token",
+    "type": "CARD_NOT_PRESENT",
+    "payment_type": "CREDIT",
+    "channel": "INTERNET",
+    "id": "tok_E96S824834Buba14yd10m908",
+    "on_file": false,
+    "payment_method": "VISA"
+  },
+  "redirect": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_service_success"
+  },
+  "post": {
+    "status": "PENDING",
+    "url": "https://soouqlive.com/paqwepoty/public/o_tab_deligate_post"
+  },
+  "auto": {
+    "status": "CANCELLED",
+    "type": "VOID",
+    "time": 168
+  },
+  "merchant": {
+    "country": "SA",
+    "id": "36815999"
+  },
+  "description": "Deligate service Request",
+  "metadata": {
+    "udf1": "Metadata 1"
+  },
+  "authentication": {
+    "id": "auth_payer_7FMq1224834JLum14Nk10B782"
+  }
+} 

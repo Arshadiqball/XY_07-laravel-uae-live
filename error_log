@@ -1,0 +1,6 @@
+[27-Sep-2022 02:00:06 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendForgotEmail.php on line 6
+[21-Aug-2024 16:30:47 Asia/Dubai] PHP Fatal error:  Cannot use empty array elements in arrays in /home/soouqlive/public_html/pa05szr48v/app/Console/Commands/CreateTgaOrder.php on line 64
+[21-Aug-2024 16:31:53 Asia/Dubai] PHP Fatal error:  Cannot use empty array elements in arrays in /home/soouqlive/public_html/pa05szr48v/app/Console/Commands/CreateTgaOrder.php on line 65
+[27-Sep-2024 19:10:50 Asia/Dubai] PHP Fatal error:  Cannot declare class App\Console\Commands\InvitePaymentDistribute because the name is already in use in /home/soouqlive/public_html/paqwepoty/app/Console/Commands/InvitePaymentDistribute.php on line 11
+[27-Sep-2024 19:13:55 Asia/Dubai] PHP Fatal error:  Cannot declare class App\Console\Commands\InvitePaymentDistribute because the name is already in use in /home/soouqlive/public_html/paqwepoty/app/Console/Commands/InvitePaymentDistribute.php on line 11
+[27-Sep-2024 19:14:23 Asia/Dubai] PHP Fatal error:  Cannot declare class App\Console\Commands\InvitePaymentDistribute because the name is already in use in /home/soouqlive/public_html/paqwepoty/app/Console/Commands/InvitePaymentDistribute.php on line 11
